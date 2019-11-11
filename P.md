@@ -1,5 +1,3 @@
-# Programmstruktur
-
 ## Header-Datei
 Beinhaltet alle Prototypen 
 
