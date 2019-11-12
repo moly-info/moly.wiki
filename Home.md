@@ -6,3 +6,7 @@ Dieses Wiki dient dazu alle Entwicklungsstadien zu dokumentieren. Zudem ist es e
 Auf der Unterseite [Projektstruktur](https://github.com/moly-info/moly/wiki/Projektstruktur) wird beschrieben wie der grundsätzliche Aufbau geplant ist und welche Variablen vorhanden sind.
 
 Das erste Modul ist das sogenannte [Hauptmodul](https://github.com/moly-info/moly/wiki/hauptmodul). Hier findet die Hauptsteuerung statt.
+
+
+
+***
