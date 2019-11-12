@@ -1,3 +1,8 @@
 # Projektdokumentation
 
 Dieses Wiki dient dazu alle Entwicklungsstadien zu dokumentieren. Zudem ist es ein Nachschlagewerk, bei dem man sich über die Funktionsweise anderer Module informieren kann. Dies setzt somit vorraus, dass bei jedem Upload auch die "Bedienungsanleitung" der eigenen Module aktuell gehalten wird.
+
+***
+Auf der Unterseite [Projektstruktur](https://github.com/moly-info/moly/wiki/Projektstruktur) wird beschrieben wie der grundsätzliche Aufbau geplant ist und welche Variablen vorhanden sind.
+
+Das erste Modul ist das sogenannte [Hauptmodul](https://github.com/moly-info/moly/wiki/hauptmodul). Hier findet die Hauptsteuerung statt.
