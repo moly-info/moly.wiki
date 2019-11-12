@@ -25,27 +25,24 @@ Stellt die Hauptfunktion "KI-Spielzug()" bereit und kann die Funktionen des Modu
 Alle Variablen sind im Heap und werden im Hauptmodul deklariert. An die einzelnen Modulen wird nur auf Nachfrage die Adresse (Zeiger) auf die jeweiligen Daten übergeben.
 
 ## Speichervariablen für Spielablauf
-| Datentyp     | Name        | Cool  |
-| ------------ |:-------------:| -----:|
+Datentyp     | Name        | Beschreibung |
+| ------------ |:-------------:|:-----|
+|char[]|name_player|einhaltet den Namen des Spielers|
+|int|money_player|Kontostand des Spielers|
+|int|money_ki|Kontostand der KI|
+|int|position_playerP|osition des Spielers auf dem Spielfeld|
+|int|position_ki|Position der KI auf dem Spielfeld|
+|struct field[]|matchfield|Array in dem jedes Element ein Feld auf dem Spielplan beschreibt|
+|int[]|colour_player|Anzahl der Straßen in den einzelnen Farben des Spielers|
+|int[]|colour_ki|Anzahl der Straßen in den einzelnen Farben der KI|
 
-
-
-
-har[]|namem_p
-le_player|einhaltet den Namen des Spielers
-int     money_player    Kontostand des Spielers
-int     money_ki        Kontostand der KI
-int	position_player	Position des Spielers auf dem Spielfeld
-int	position_ki	Position der KI auf dem Spielfeld
-struct field[]	matchfield	Array in dem jedes Element ein Feld auf dem Spielplan beschreibt
-int[]	colour_player	Anzahl der Straßen in den einzelnen Farben des Spielers
-int[]	colour_ki	Anzahl der Straßen in den einzelnen Farben der KI
-
-Datenstruktur field
-int	owner	Wem gehört das Feld (0 = niemand, 1 = Spieler, 2 = KI)
-Char[]	name	Straßennamen / Aktionsfeldname
-char	colour	Farbkategorie (Davor im Katalog festgelegt)
-int	price	Kaufpreis
-int[6]	rent	Mietpreise mit verschiedenen Häuseranzahl
-(int)	(mortgage)	(Hypothekenwert)
-int	house	Anzahl der Häuser
+## Datenstruktur field
+| Datentyp     | Name        | Beschreibung |
+| ------------ |:-------------:| :-----|
+|int|owner|Wem gehört das Feld (0 = niemand, 1 = Spieler, 2 = KI)|
+|Char[]|name|Straßennamen / Aktionsfeldname|
+|char|colour|Farbkategorie (Davor im Katalog festgelegt)|
+|int|price|Kaufpreis|
+|int[6]|rent|Mietpreise mit verschiedenen Häuseranzahl|
+|(int)|(mortgage)|(Hypothekenwert)|
+|int|house|Anzahl der Häuser|
