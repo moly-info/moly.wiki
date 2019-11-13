@@ -1,8 +1,8 @@
-In diesem Modul wird die gesamte Ausgabe geregelt die nicht mit einfachen printf("Blablabla") realisert werden können. Beispiele dafür wären das Spielfeld, das Logo, Straßenkarten, Aktionskarten usw..
+***In diesem Modul wird die gesamte Ausgabe geregelt die nicht mit einfachen printf("Blablabla") realisert werden können. Beispiele dafür wären das Spielfeld, das Logo, Straßenkarten, Aktionskarten usw..
 ***
 ## int matchfield_update (void)
 Die Funktion kann von jedem aufgerufen werden und aktualisiert das Spielfeld in der Konsolenausausgabe.
-_Achtung:_ Die gesamte Ausgabe wird komplett gelöscht. Somit muss erst geupdatet werden, bevor weitere Kommunikation mit dem Spieler stattfindet.
+*Achtung:* Die gesamte Ausgabe wird komplett gelöscht. Somit muss erst geupdatet werden, bevor weitere Kommunikation mit dem Spieler stattfindet.
 Der Rückgabeparameter gibt stets 0 zurück wenn alles funktioniert.
 Sollte bei der Ausgabe ein Fehler auftreten wird 1 zurückgegeben. Das Ergebnis muss allerdings nicht unbedingt ausgewertet werden.
 
