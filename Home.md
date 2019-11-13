@@ -3,7 +3,7 @@
 Dieses Wiki dient dazu alle Entwicklungsstadien zu dokumentieren. Zudem ist es ein Nachschlagewerk, bei dem man sich über die Funktionsweise anderer Module informieren kann. Dies setzt somit vorraus, dass bei jedem Upload auch die "Bedienungsanleitung" der eigenen Module aktuell gehalten wird.
 
 ***
-[Hier](https://desktop.github.com/moly-info/moly/wiki/Synchronisierung) wird beschrieben wie du deinen Rechner auf die Synchronisierung vorbereitest und es effektiv nutzt.
+[Hier](https://desktop.github.com/moly-info/moly/wiki/synchronisierung) wird beschrieben wie du deinen Rechner auf die Synchronisierung vorbereitest und es effektiv nutzt.
 
 Auf der Unterseite [Projektstruktur](https://github.com/moly-info/moly/wiki/Projektstruktur) wird beschrieben wie der grundsätzliche Aufbau geplant ist und welche Variablen vorhanden sind.
 
