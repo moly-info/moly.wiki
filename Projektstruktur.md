@@ -35,6 +35,7 @@ Datentyp     | Name        | Beschreibung |
 |struct field[]|matchfield|Array in dem jedes Element ein Feld auf dem Spielplan beschreibt|
 |int[]|colour_player|Anzahl der Straßen in den einzelnen Farben des Spielers|
 |int[]|colour_ki|Anzahl der Straßen in den einzelnen Farben der KI|
+|int|number_streets|Anzahl der verschiedenen Felder|
 
 ## Datenstruktur field
 | Datentyp     | Name        | Beschreibung |
