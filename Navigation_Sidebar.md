@@ -6,7 +6,7 @@
 [Einrichtung Synchronisierung](https://github.com/moly-info/moly/wiki/Synchronisierung)
 
 ## Modulaufbau
-[header.h](https://github.com/moly-info/moly/wiki/header.h)
+[Header](https://github.com/moly-info/moly/wiki/header.h)
 
 [Hauptmodul](https://github.com/moly-info/moly/wiki/main.c-(Hauptmodul))
 
@@ -17,3 +17,5 @@
 ## Datenaufbau
 
 [Datenstruktur](https://github.com/moly-info/moly/wiki/Datenstruktur)
+
+[Dateiaufbau](https://github.com/moly-info/moly/wiki/Dateiaufbau)
