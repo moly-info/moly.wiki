@@ -7,7 +7,7 @@ Zudem wird eine Funktion bereitstellt die bei der Auswahl von Optionen in Zahlen
 
 _Aufrufparameter:_ **char filename[15]**
 Beim Aufrufen muss lediglich der Pfad/Dateiname als String übergeben werden. Beispiel dafür wäre "logo.txt". Hier wird die Textdatei logo im Hauptverzeichnis der Anwendung ausgelesen und ausgegeben.
-_Rückgabeparamter:_ **int**
+> _Rückgabeparamter:_ **int**
 Hier können Fehler ausgewertet werden.
 return 0: Es liegt kein Fehler vor
 return 1: Funktion wurde vorzeitig abgebrochen, weil die Datei nicht geöffnet werden konnte(Fehler wird auch auf Konsole ausgegeben)
