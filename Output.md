@@ -2,7 +2,7 @@ In diesem Modul wird die gesamte Ausgabe geregelt die nicht mit einfachen printf
 Zudem wird eine Funktion bereitstellt die bei der Auswahl von Optionen in Zahlenform die korrekte Eingabe kontrolliert und evtl eine neue Eingabe fordert.
 ***
 
-## int show_file(char filename[15])
+### int show_file(char filename[15])
 ###### Einfache .txt Datei in der Konsole Zeilfe für Zeile ausgeben.
 
 _Aufrufparameter:_ **char filename[15]**
@@ -17,7 +17,7 @@ _Zusatzinfo:_ Es werden maximal 500 Zeichen pro Zeile ausgelesen.
 
 
 
-## void matchfield_update(int field_id, char text[200])
+### void matchfield_update(int field_id, char text[200])
 ###### Aktualisierung des Spielfelds auf den aktuellen Spielstand. Auf Wunsch wird rechts neben dem Spielfeld auch noch die aktuelle Straßeninformationskarte bzw. aktuelle Aktionskarte angezeigt.
 > ACHTUNG: Die komplette Ausgabe wird erst geleert. Somit sind alle Ausgaben weg!
 
