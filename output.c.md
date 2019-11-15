@@ -56,6 +56,7 @@ Diese Funktion ermöglicht eine farbige Ausgabe, damit Farben der Straßen etc. 
 
 #### void card_whrite (int field_id, int zeile)
 > locked: Diese Funktion wird aussschließlich von der Funktion matchfield_update() aufgerufen, da keine andere Funktion damit etwas anfangen kann.
+
 Da die Karte rechts vom Spielfeld dargestellt werden soll ist die Schwierigkeit, dass die Konsole nur Zeilenweise ausgeben kann und keine Spalten erzeugen kann. Somit ruft die funktion matchfield_update() nach jeder Zeile diese Funktion auf und ermittelt ihr, in welcher Zeile sie gerade ist. Die Funktion ermittelt dann, ob eine Karte mit ausgegeben werden soll und ermittelt dann, welcher Inhalt ausgegeben werden muss.
 Auch hier wird die farbige Ausgabe mitverwendet.
 Zudem überprüft die Funktion ob es eine Straße ist, die ausgegeben werden soll, eine Aktionskarte oder ein Startfeld als besonders Feld.
