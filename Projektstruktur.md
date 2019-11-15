@@ -59,4 +59,5 @@ Datentyp     | Name        | Beschreibung |
 |int|gegner_plus|Betrag der dem gegnerischen Spieler gutgeschrieben wird|
 |int|player_minus|Betrag der dem Spieler, der die Karte gezogen hat,  abgezogen wird|
 |int|player_plus|Betrag der dem Spieler, der die Karte gezogen hat, gutgeschrieben wird|
+
 Achtung: der Begriff player ist in diesem Zusammenhang nicht unbedingt der Computerbenutzer sondern kann auch die KI sein.
