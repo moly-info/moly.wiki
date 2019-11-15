@@ -4,25 +4,36 @@ Das Hauptmodul enthält die _main()_ Funktion und ist somit das Modul das alle M
 
 ***
 ## Interne Variablen
-#### int turn
+#### int turn;
 In dieser Variable wird gespeichert, wer gerade am Zug ist. Dies erleichtert die koordination während dem Spiels. Zudem ist die Variable nötig, um den Spielstand zu speichern und einen alten Spielstand wieder laden zu können.
 
 ***
 ## Interne Funktionen
 
-#### int fetch_data(void)
-| Vorraussetzung     | Beschreibung      |
-| ------------ |-------------|
-|streetdata.txt|In dieser Datei sind alle Daten der einzelnen Spielfelder einzutragen.|
+#### void welcome (void)
+Diese Funktion ist die erste die im Spiel aufgerufen wird und fragt erst nach, ob ein neues Spiel erstellt werden soll oder ein bestehender Spielstand geladen werden soll. Zudem soll der Benutzer die Möglichkeit haben die Spielregeln anzuschauen.
 
-Die Funktion öffnet die Datei streetdata.txt die folgendermaßen aufgebaut ist:
-Jede Zeile steht für ein Feld. Alle einzelnen Daten zu dieser Straße stehen in der festgelegten Reihenfolge (Name, Farbe, Preis, Miete mit Häusern, Anzahl der Häuser) hintereinander und sind mit der Zeichenfolge ,; getrennt.
-Die Funktion zählt, wie viele Felder vorhanden sind, reserviert den Speicherplatz für einen Array der Datenstruktur field und schreibt alle Daten in diesen Array. Als Owner wird immer 0 (entspricht niemandem) eingetragen.
-Rückgabewert ist 0 wenn alles fehlerfrei durchgelaufen ist (ansonsten return 1).
+#### void new_game(void)
+Es wird ein neues Spiel gestartet. Die Ausgabe wird gelöscht und die GrundStraßendaten werden in den Heap geladen. Dann muss der Spieler einen Nicknamen eingeben unter dem er spielen möchte. (Dieser Name erscheint später auch bei der Auswahl des savegames.)
 
-### int welcome(void)
-Diese Funktion leitet das Spiel ein. Fragt nach dem Namen, informiert über den Kontostand etc. Zudem hat der Spieler die Mölichkeit das Regelwerk zu öffnen.
-Rückgabewert ist 0 wenn alles fehlerfrei durchgelaufen ist (ansonsten return 1).
+#### int load_game (void)
+Um in der nächsten Funktion die Datein einlesen zu können wird zunächst der richtige Dateipfad erstellt. 
+Die Funktion sucht zuerst nach verfügbaren Savegames. Maximal können 8 Spielstände gespeichert werden. Alle verfügbaren Savegames werden nummeriert in einer Tabelle visualisert. Der User muss nun die gewünschte Nummer eingegeben. Dann hat er die Wahl das Savegame zu löschen oder zu laden. Ist kein Savegame vorhanden, wird ein neues Savegame erstellt. Sollte ein Spiel geladen werden ruft diese Funktion die Funktion fetch_data auf, mit dem erstellten Pfad.
+
+| Returnwert | Bedeutung |
+| :--- | :---- |
+|return 0| Pfad wurde fehlerfrei erstellt und die Daten werden geladen.|
+|return 1| es gab kein Savegame und ein neus wurde erstellt|
+|return 2| Savegame wurde gelöscht|
+|return 3| Es Gab einen Fehler bei der auswahl|
+
+#### int fetch_data(char filename[])
+Die Funktion öffnet eine Datei die unter dem Pfad/namen filename[] gespeichert ist. In ihr stehen alle Daten, die für das Spiel notwendig und werden in dieser Funktion in den Heap gespeichert um direkten Zugriff darauf zu haben. Dabei liest die Funktion die erste Zeile aus, in der Name, Kontostand, Farbe, Position etc. stehen. Im Anschluss werden alle anderen Zeilen hintereinander ausgelesen. (In jeder Zeile stehen die Daten zu einer Straße. Die genaue Datenstruktur wird unter dem Punkt "Datenfiles" genauer beschrieben. Gleichzeitg wird die Anzahl der vorhanden Straßen ermittelt und in der globalen Variable number_streets gespeichert.
+| Returnwert | Bedeutung |
+| :--- | :---- |
+|return 0| Die Daten konnten Fehlerfrei eingelesen werden.|
+|return 1| Es ist zu wenig Speicherplatz vorhanden, um alle Daten in den Heap zu speichern.|
+|return 2| Die Datei konnte nicht geöffnet werden.(verwendeter Pfad wird in Konsole ausgegeben)|
 
 ### int schreibe_data(void)
 Diese Funktion ist eine reine Hilfsfunktion um das korrekte Einlesen der Straßendaten kontrollieren zu können.
