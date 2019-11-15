@@ -1,5 +1,19 @@
 ## Grundinformationen
+[output.c](https://github.com/moly-info/moly/wiki/home)
 
+[Spielregeln](https://github.com/moly-info/moly/wiki/rules)
+
+[Einrichtung Synchronisierung](https://github.com/moly-info/moly/wiki/Synchronisierung)
 
 ## Modulaufbau
+[header.h](https://github.com/moly-info/moly/wiki/header.h)
+
 [Hauptmodul](https://github.com/moly-info/moly/wiki/main.c-(Hauptmodul))
+
+[output.c](https://github.com/moly-info/moly/wiki/output.c)
+
+[spielmechanik.c](https://github.com/moly-info/moly/wiki/spielmechanik.c)
+
+## Datenaufbau
+
+[Datenstruktur](https://github.com/moly-info/moly/wiki/Datenstruktur)
