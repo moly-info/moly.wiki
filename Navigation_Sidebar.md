@@ -6,7 +6,7 @@
 [Einrichtung Synchronisierung](https://github.com/moly-info/moly/wiki/Synchronisierung)
 
 ## Modulaufbau
-[Header](https://github.com/moly-info/moly/wiki/header.h)
+[Header](https://github.com/moly-info/moly/wiki/Header)
 
 [Hauptmodul](https://github.com/moly-info/moly/wiki/main.c-(Hauptmodul))
 
