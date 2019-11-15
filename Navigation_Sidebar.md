@@ -1,5 +1,6 @@
 ## Grundinformationen
 [Home](https://github.com/moly-info/moly/wiki/home)
+
 [Spielregeln](https://github.com/moly-info/moly/wiki/rules)
 
 [Einrichtung Synchronisierung](https://github.com/moly-info/moly/wiki/Synchronisierung)
