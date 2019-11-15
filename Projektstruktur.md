@@ -53,8 +53,8 @@ Datentyp     | Name        | Beschreibung |
 ## Datenstruktur actioncard
 | Datentyp     | Name        | Beschreibung |
 | ------------ |:-------------:| :-----|
-|char[]|title|Aussagekräftige Bezeichnung für die Aktionskarte|
-|char[]|text|Text der auf der Karte steht (wird mit ausgegeben)|
+|char[20]|title|Aussagekräftige Bezeichnung für die Aktionskarte|
+|char[300]|text|Text der auf der Karte steht (wird mit ausgegeben)|
 |int|gegner_minus|Betrag der dem gegnerischen Spieler abgezogen wird|
 |int|gegner_plus|Betrag der dem gegnerischen Spieler gutgeschrieben wird|
 |int|player_minus|Betrag der dem Spieler, der die Karte gezogen hat,  abgezogen wird|
