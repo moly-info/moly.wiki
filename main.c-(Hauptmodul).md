@@ -3,6 +3,9 @@ _Im Folgenden wird der genaue Aufbau des Hauptmoduls beschrieben und erklärt:_
 Das Hauptmodul enthält die _main()_ Funktion und ist somit das Modul das alle Module benötigt und verbindet. Zu Spielbeginn organisert das Modul das komplette Spiel und fungiert im Prinzip als "Spielleiter".
 
 ***
+## Interne Variablen
+#### int turn
+In dieser Variable wird gespeichert, wer gerade am Zug ist. Dies erleichtert die koordination während dem Spiels. Zudem ist die Variable nötig, um den Spielstand zu speichern und einen alten Spielstand wieder laden zu können.
 
 ***
 ## Interne Funktionen
