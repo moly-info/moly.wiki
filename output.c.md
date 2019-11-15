@@ -3,7 +3,7 @@ Zudem wird eine Funktion bereitstellt die bei der Auswahl von Optionen in Zahlen
 ***
 
 ### int show_file(char filename[15])
-###### Einfache .txt Datei in der Konsole Zeilfe für Zeile ausgeben.
+Einfache .txt Datei in der Konsole Zeilfe für Zeile ausgeben.
 
 _Aufrufparameter:_ **char filename[15]**
 Beim Aufrufen muss lediglich der Pfad/Dateiname als String übergeben werden. Beispiel dafür wäre "logo.txt". Hier wird die Textdatei logo im Hauptverzeichnis der Anwendung ausgelesen und ausgegeben.
@@ -15,10 +15,10 @@ return 1: Funktion wurde vorzeitig abgebrochen, weil die Datei nicht geöffnet w
 
 _Zusatzinfo:_ Es werden maximal 500 Zeichen pro Zeile ausgelesen.
 
-
-
+***
+ 
 ### void matchfield_update(int field_id, char text[200])
-###### Aktualisierung des Spielfelds auf den aktuellen Spielstand. Auf Wunsch wird rechts neben dem Spielfeld auch noch die aktuelle Straßeninformationskarte bzw. aktuelle Aktionskarte angezeigt.
+Aktualisierung des Spielfelds auf den aktuellen Spielstand. Auf Wunsch wird rechts neben dem Spielfeld auch noch die aktuelle Straßeninformationskarte bzw. aktuelle Aktionskarte angezeigt.
 > ACHTUNG: Die komplette Ausgabe wird erst geleert. Somit sind alle Ausgaben weg!
 
 _Aufrufparamter:_ **int field_id** und **char text[200]
@@ -33,3 +33,9 @@ Auch bei einem Aktionsfeld wird die field_id übergeben, da die Funktion eingens
 
 ## Interne Funktionen
 Die folgenden Funktionen arbeiten nur innerhalb des Moduls und werden den anderen Modulen nicht zur Verfügung stehen.
+
+#### int print_char(int anzahl, char inhalt[])
+Gibt einen beliebigen Text beliebig oft hintereinander aus. (Hilfreich beim erstellen von Tabellen) Dabei wird als 1. Parameter die Anzahl der auszuführenden Ausgaben festgelegt. Der 2. Parameter ist der Text, der wiederholt wird, der als String an die Funktion übergeben wird.
+
+#### void absatz(void)
+Diese Funktion generiert in der Ausgabe lediglich einen Absatz. Dabei soll der Programmcode übersichtlicher werden, da unschöne Befehle printf("\n); durch ein sehr aussagekräftiges absatz(); ersetzt wird.
