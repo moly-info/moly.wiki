@@ -5,7 +5,9 @@ Das Hauptmodul enthält die _main()_ Funktion und ist somit das Modul das alle M
 ***
 
 ***
-### int fetch_data(void)
+## Interne Funktionen
+
+#### int fetch_data(void)
 | Vorraussetzung     | Beschreibung      |
 | ------------ |-------------|
 |streetdata.txt|In dieser Datei sind alle Daten der einzelnen Spielfelder einzutragen.|
