@@ -1,5 +1,0 @@
-# Grundinformationen
-Grundlegendes
-Spielregeln
-
-#Modulaufbau
