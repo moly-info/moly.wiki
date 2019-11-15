@@ -32,10 +32,11 @@ Datentyp     | Name        | Beschreibung |
 |int|money_ki|Kontostand der KI|
 |int|position_playerP|osition des Spielers auf dem Spielfeld|
 |int|position_ki|Position der KI auf dem Spielfeld|
-|struct field[]|matchfield|Array in dem jedes Element ein Feld auf dem Spielplan beschreibt|
+|struct field*|matchfield|Array in dem jedes Element ein Feld auf dem Spielplan beschreibt|
 |int[]|colour_player|Anzahl der Straßen in den einzelnen Farben des Spielers|
 |int[]|colour_ki|Anzahl der Straßen in den einzelnen Farben der KI|
 |int|number_streets|Anzahl der verschiedenen Felder|
+|struct actioncard*|actioncards|Array in dem alle zur Verfügung stehenden Aktionskarten gespeichert werden|
 
 ## Datenstruktur field
 | Datentyp     | Name        | Beschreibung |
@@ -47,3 +48,15 @@ Datentyp     | Name        | Beschreibung |
 |int[6]|rent|Mietpreise mit verschiedenen Häuseranzahl|
 |(int)|(mortgage)|(Hypothekenwert)|
 |int|house|Anzahl der Häuser|
+
+
+## Datenstruktur actioncard
+| Datentyp     | Name        | Beschreibung |
+| ------------ |:-------------:| :-----|
+|char[]|title|Aussagekräftige Bezeichnung für die Aktionskarte|
+|char[]|text|Text der auf der Karte steht (wird mit ausgegeben)|
+|int|gegner_minus|Betrag der dem gegnerischen Spieler abgezogen wird|
+|int|gegner_plus|Betrag der dem gegnerischen Spieler gutgeschrieben wird|
+|int|player_minus|Betrag der dem Spieler, der die Karte gezogen hat,  abgezogen wird|
+|int|player_plus|Betrag der dem Spieler, der die Karte gezogen hat, gutgeschrieben wird|
+Achtung: der Begriff player ist in diesem Zusammenhang nicht unbedingt der Computerbenutzer sondern kann auch die KI sein.
