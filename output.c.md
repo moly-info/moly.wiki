@@ -39,3 +39,9 @@ Gibt einen beliebigen Text beliebig oft hintereinander aus. (Hilfreich beim erst
 
 #### void absatz(void)
 Diese Funktion generiert in der Ausgabe lediglich einen Absatz. Dabei soll der Programmcode übersichtlicher werden, da unschöne Befehle printf("\n); durch ein sehr aussagekräftiges absatz(); ersetzt wird.
+
+#### void colourize (char colour)
+Diese Funktion ermöglicht eine farbige Ausgabe, damit Farben der Straßen etc. farbig gestaltet werden können. Im Vorraus ausgesuchte Farbkombinationen werden über die Integer-Methode je nach Eingabe des char Zeichens eingestellt und können mit dem Zeichen 'x' wieder deaktiviert werden. Wird die Funktion beispielsweise mit Rot aufgerufen wird alles Rot ausgegeben, bis dies mit 'x' zurückgesetzt wird.
+|char-Wert| Farbe|
+|:--:|:---|
+|g|grün|
