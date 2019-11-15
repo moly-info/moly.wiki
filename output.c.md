@@ -52,3 +52,6 @@ Diese Funktion ermöglicht eine farbige Ausgabe, damit Farben der Straßen etc. 
 |'o'| orange|
 |'p'| pink|
 |'x'| Farbe auf Standard zurücksetzen|
+
+
+#### void card_whrite (int field_id, int zeile)
