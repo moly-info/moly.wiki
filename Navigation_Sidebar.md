@@ -19,3 +19,5 @@
 [Datenstruktur](https://github.com/moly-info/moly/wiki/Datenstruktur)
 
 [Dateiaufbau](https://github.com/moly-info/moly/wiki/Dateiaufbau)
+
+[Datenzugriff](https://github.com/moly-info/moly/wiki/Datenzugriff)
