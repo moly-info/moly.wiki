@@ -13,7 +13,21 @@ Hier können Fehler ausgewertet werden.
 return 0: Es liegt kein Fehler vor
 return 1: Funktion wurde vorzeitig abgebrochen, weil die Datei nicht geöffnet werden konnte(Fehler wird auch auf Konsole ausgegeben)
 
->_Zusatzinfo:_ Es werden maximal 500 Zeichen pro Zeile ausgelesen.
+_Zusatzinfo:_ Es werden maximal 500 Zeichen pro Zeile ausgelesen.
+
+
+
+## void matchfield_update(int field_id, char text[200])
+###### Aktualisierung des Spielfelds auf den aktuellen Spielstand. Auf Wunsch wird rechts neben dem Spielfeld auch noch die aktuelle Straßeninformationskarte bzw. aktuelle Aktionskarte angezeigt.
+> ACHTUNG: Die komplette Ausgabe wird erst geleert. Somit sind alle Ausgaben weg!
+
+_Aufrufparamter:_ **int field_id** und **char text[200]
+Man hat die Möglichkeit eine Karte rechts vom Spielfeld ausgeben zu können. Sollte eine normale Straße ausgegeben werden gibt man beim 1.Parameter die Feld-ID durch. In der Regel ist dies die aktuelle Position des Players. Da alles Straßen in einem Array gespeichert sind fängt es bei 0 an kann maximal den Wert der Variable number_streets -1 haben.
+Auch bei einem Aktionsfeld wird die field_id übergeben, da die Funktion eingenständig erkennt, dass es ein Aktionsfeld ist. Zudem sollte im 2.Parameter der Text der Aktionskarte übergeben werden. Dieser kann maximal 200 Zeichen enthalten.
+
+==> matchfield_update(Nummer des Feldes, "Bei Aktionskarten den Text ansonsten NULL");
+
+
 
 ***
 
