@@ -1,5 +1,5 @@
 ## Grundinformationen
-[output.c](https://github.com/moly-info/moly/wiki/home)
+[Home](https://github.com/moly-info/moly/wiki/home)
 
 [Spielregeln](https://github.com/moly-info/moly/wiki/rules)
 
