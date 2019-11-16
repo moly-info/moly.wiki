@@ -15,7 +15,7 @@ Diese Variablen können wie normale Variablen behandelt werden. In den folgenden
 | | `char *zw = name_player; ` |  |
 ***
 ## Feldkarte
-Hier wird als Variable `i` ein Integer verwendet der bei 0 beginnt und die Felder durchnummerriert. (Damit wählt man die i-te Feldkarte aus dem Stapel. Die Miete wird am Beispiel von 2 Häusern behandelt.
+Hier wird als Variable `i` ein Integer verwendet der bei 0 beginnt und die Felder durchnummerriert. (Damit wählt man die i-te Feldkarte aus dem Stapel. Die Miete und der Kaufpreis für ein Haus wird am Beispiel von 2 Häusern behandelt.
 
 | | read | write |
 | :-- | :-- | :-- |
@@ -26,3 +26,4 @@ Hier wird als Variable `i` ein Integer verwendet der bei 0 beginnt und die Felde
 | int price | `zw = matchfield[i].price` | `matchfield[i].price = zw;` |
 | int rent[2] | `zw = matchfield[i].rent[2]` | `matchfield[i].rent[2] = zw;` |
 | int house | `zw = matchfield[i].house ` | `matchfield[i].house= zw;` |
+| int price_house[2] | `zw = matchfield[i].price_house[1]` | `matchfield[i].price_house[1] = zw;` |
