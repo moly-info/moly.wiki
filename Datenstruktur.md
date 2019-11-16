@@ -48,6 +48,7 @@ Datentyp     | Name        | Beschreibung |
 |int[6]|rent|Mietpreise mit verschiedenen Häuseranzahl|
 |(int)|(mortgage)|(Hypothekenwert)|
 |int|house|Anzahl der Häuser|
+|int[4]|price_house|Kaufpreis des 1., 2., 3. und 4. Hauses|
 
 
 ## Datenstruktur actioncard
