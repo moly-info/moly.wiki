@@ -11,11 +11,11 @@ Die erste Zeile ist für die Grund-Daten des Spiels zuständig.
 
 Alle weiteren Zeilen stehen für Straßen.
 
-| owner | name | colour | price | rent 0 | rent 1 | rent 2 | rent 3 | rent 4 | rent 5 | rent 6 | house |
-| :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| int | char[45] | char | int | int | int | int | int | int | int | int | int |
-| _0_ | _Marienstrasse_ | _b_ | _200000_ | _100_ | _200_ | _250_ | _300_ | _350_ | _400_ | _500_ | _0_ | 
-| _0_ | _Aktionskarte_ |  |  |  |  |  |  |  |  |  |  | 
+| owner | name | colour | price | rent 0 | rent 1 | rent 2 | rent 3 | rent 4 | rent 5 | rent 6 | house | price_house 1 | price_house 2 | price_house 3 | price_house 4 |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| int | char[45] | char | int | int | int | int | int | int | int | int | int |  int | int | int | int | 
+| _0_ | _Marienstrasse_ | _b_ | _200000_ | _100_ | _200_ | _250_ | _300_ | _350_ | _400_ | _500_ | _0_ | _100_ | _110_ | _120_ | _130_ |
+| _0_ | _Aktionskarte_ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
 
 ***
 ## savegame1.txt
