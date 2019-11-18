@@ -56,6 +56,8 @@ Diese Funktion ermöglicht eine farbige Ausgabe, damit Farben der Straßen etc. 
 |'x'| Farbe auf Standard zurücksetzen|
 
 
+Bei den echten Spielkarten entspricht dunkelblau blau, hellblau türkis, und braun ist grau.
+
 #### void card_whrite (int field_id, int zeile)
 > locked: Diese Funktion wird aussschließlich von der Funktion matchfield_update() aufgerufen, da keine andere Funktion damit etwas anfangen kann.
 
