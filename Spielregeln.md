@@ -1,4 +1,4 @@
-Jeder Spieler erhält zu Spielbeginn eine Figur(x -> grün oder y -> rot) und 30.000 Startkapital.
+Jeder Spieler erhält zu Spielbeginn eine Figur(x -> grün oder o -> rot) und 30.000 Startkapital.
 Alle Mitspieler starten in der ersten oberen Zeile des Tabellenförmigen Moly Spielfeldes.
 
 Es wird mit einem Würfel gewürfelt. Der Spieler, der an der Reihe ist zieht soviel Zeilen weiter, wie die gewürfelte Augenzahl.
