@@ -47,7 +47,9 @@ Diese Funktion ermöglicht eine farbige Ausgabe, damit Farben der Straßen etc. 
 | :---:| :--------|
 |'g'| grün|
 |'y'| gelb|
-|'b'| blau|
+|'b'| dunklblau|
+|'h'| türkis|
+|'i'| grau|
 |'r'| rot|
 |'o'| orange|
 |'p'| pink|
