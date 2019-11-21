@@ -24,7 +24,6 @@ Die Funktion sucht zuerst nach verfügbaren Savegames. Maximal können 8 Spielst
 | :--- | :---- |
 |return 0| Pfad wurde fehlerfrei erstellt und die Daten werden geladen.|
 |return 1| es gab kein Savegame und ein neus wurde erstellt|
-|return 2| Savegame wurde gelöscht|
 |return 3| Es Gab einen Fehler bei der auswahl|
 
 #### int fetch_data(char filename[])
