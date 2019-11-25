@@ -6,6 +6,13 @@ Das Hauptmodul enthält die _main()_ Funktion und ist somit das Modul das alle M
 ## Interne Variablen
 #### int turn;
 In dieser Variable wird gespeichert, wer gerade am Zug ist. Dies erleichtert die koordination während dem Spiels. Zudem ist die Variable nötig, um den Spielstand zu speichern und einen alten Spielstand wieder laden zu können.
+#### int user = 1;
+Hier wird festgelegt, dass der Computerbenutzer die SpielerID 1 hat. Würde man auf einen Multiplayermodus erweitern, könnte man users mit den IDs 3, 4, 5, ... erweitern
+#### int ki = 2;
+Hier wird nur festglegt, dass der die Person mit der ID 2 der Computer ist und somit eine KI-Eingabe notwendig ist.
+#### int status;
+Diese Variable sagt der while Schleife, ob ein weiterer Spielzug mit dem nächsten Spiler ausgeführt wird. Aktuell ist es nur notwendig beim überprüfen ob einer Pleite ist. Zudem kann hier im Pausenmenü eingetragen werden, dass das Spiel nach dem nächsten Zug beendet wird.
+
 
 ***
 ## Interne Funktionen
