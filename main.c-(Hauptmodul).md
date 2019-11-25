@@ -28,6 +28,7 @@ Die Funktion sucht zuerst nach verfügbaren Savegames. Maximal können 8 Spielst
 
 #### int fetch_data(char filename[])
 Die Funktion öffnet eine Datei die unter dem Pfad/namen filename[] gespeichert ist. In ihr stehen alle Daten, die für das Spiel notwendig und werden in dieser Funktion in den Heap gespeichert um direkten Zugriff darauf zu haben. Dabei liest die Funktion die erste Zeile aus, in der Name, Kontostand, Farbe, Position etc. stehen. Im Anschluss werden alle anderen Zeilen hintereinander ausgelesen. (In jeder Zeile stehen die Daten zu einer Straße. Die genaue Datenstruktur wird unter dem Punkt "Datenfiles" genauer beschrieben. Gleichzeitg wird die Anzahl der vorhanden Straßen ermittelt und in der globalen Variable number_streets gespeichert.
+
 | Returnwert | Bedeutung |
 | :--- | :---- |
 |return 0| Die Daten konnten Fehlerfrei eingelesen werden.|
