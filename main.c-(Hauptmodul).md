@@ -33,6 +33,10 @@ Die Funktion sucht zuerst nach verfügbaren Savegames. Maximal können 8 Spielst
 |return 1| es gab kein Savegame und ein neus wurde erstellt|
 |return 3| Es Gab einen Fehler bei der auswahl|
 
+#### int save_game()
+Um Spielstände speichern zu können müssen alle Daten in einer .txt Datei gespeichert werden. Dabei wird wie in der data.txt in der ersten Zeile die Grundspieldaten eingespeichert, die mit der Funktion fetch_data(void) ganz normal in den Heap wieder eingelesen werden können.
+
+
 #### int fetch_data(char filename[])
 Die Funktion öffnet eine Datei die unter dem Pfad/namen filename[] gespeichert ist. In ihr stehen alle Daten, die für das Spiel notwendig und werden in dieser Funktion in den Heap gespeichert um direkten Zugriff darauf zu haben. Dabei liest die Funktion die erste Zeile aus, in der Name, Kontostand, Farbe, Position etc. stehen. Im Anschluss werden alle anderen Zeilen hintereinander ausgelesen. (In jeder Zeile stehen die Daten zu einer Straße. Die genaue Datenstruktur wird unter dem Punkt "Datenfiles" genauer beschrieben. Gleichzeitg wird die Anzahl der vorhanden Straßen ermittelt und in der globalen Variable number_streets gespeichert.
 
@@ -42,11 +46,20 @@ Die Funktion öffnet eine Datei die unter dem Pfad/namen filename[] gespeichert 
 |return 1| Es ist zu wenig Speicherplatz vorhanden, um alle Daten in den Heap zu speichern.|
 |return 2| Die Datei konnte nicht geöffnet werden.(verwendeter Pfad wird in Konsole ausgegeben)|
 
-### int schreibe_data(void)
+#### int schreibe_data(void)
 Diese Funktion ist eine reine Hilfsfunktion um das korrekte Einlesen der Straßendaten kontrollieren zu können.
 Dabei werden einfach die wichtigsten Daten der Straßen nacheinander in der Konsole ausgegeben.
 Rückgabewert ist 0 wenn alles fehlerfrei durchgelaufen ist (ansonsten return 1).
 
-### void end(void)
+#### void end(void)
 Diese Funktion wird aufgerufen, wenn das Spiel beendet ist/wird. Sie gibt den Speicherplatz im Heap frei und verabschiedet sich vom Spieler.
 Rückgabewert ist 0 wenn alles fehlerfrei durchgelaufen ist (ansonsten return 1).
+
+#### void free_heap(void)
+Diese Funktion gibt den Speicherplatz des Heaps wieder frei.
+
+#### break_menue(void)
+Diese Funktion realisiert das  Pausenmenü, in dem man dann auswählen kann, ob man das Spiel speichern will, einen anderen Spielstand laden will, weiterspielen möchte oder das Spiel nach dem aktuellen Spielzug beenden möchten.
+
+#### int clear_output(void)
+Diese Funktion leert die Konsole um sie Übersichtlich zu halten.
