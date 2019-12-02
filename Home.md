@@ -9,6 +9,9 @@ Auf der Unterseite [Projektstruktur](https://github.com/moly-info/moly/wiki/Proj
 
 Das erste Modul ist das sogenannte [Hauptmodul](https://github.com/moly-info/moly/wiki/hauptmodul). Hier findet die Hauptsteuerung statt.
 
+***
+Unsere Zahlendaten für die Karten sind von [hier](https://www.weinbauregister.de/monopoly-karten-vorlage/wunderbar-card-printable-gallery-category-page-37/)
+
 
 
 ***
