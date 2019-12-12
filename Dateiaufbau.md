@@ -34,6 +34,16 @@ Alle weiteren Zeilen stehen für Straßen und enthalten die Daten des aktuellen 
 | _2_ | _Marienstrasse_ | _b_ | _200000_ | _100_ | _200_ | _250_ | _300_ | _350_ | _400_ | _500_ | _3_ | 
 
 ***
+## actioncards.txt
+In dieser Datei sind alle Daten der Aktionskarten gespeichert. Auch diese können beliebig erweitert werden. Auch hier sind die Werte mit ,; getrennt.
+
+| Titel | Text | gegnerMinus| gegnerPlus | playerMinus | playerPlus |
+| :--: | :--: | :--: | :--: | :--: | :--: |
+| char[20] | char[200] | int | int | int | int |
+| _Gewinn!_ | _Sie haben im Lotto 4000 Euro gewonnen._ | _0_ | _0_ | _0_ | _4000_ | 
+
+Unter player ist immer der gemeint, der die Karte zieht und als gegner immer der andere. Somit ist hier nicht auf dem normalen Player und KI zu verweisen.
+***
 
 ## rules.txt
 Dies ist nur eine Beispieldatei die mit jedem beliebigen Text beschrieben werden kann.
