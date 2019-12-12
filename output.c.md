@@ -34,6 +34,10 @@ Auch bei einem Aktionsfeld wird die field_id übergeben, da die Funktion eingens
 ## Interne Funktionen
 Die folgenden Funktionen arbeiten nur innerhalb des Moduls und werden den anderen Modulen nicht zur Verfügung stehen.
 
+#### void strassenwrite() und void actioncardwrite()
+Reine Hilfsfunktionen um im Falle der Fehlersuche alle eingelesenen Daten auszugeben. Somit kann kontrolliert werden wie viele Elemente und welche richtig eingelesen wurden.
+
+
 #### int print_char(int anzahl, char inhalt[])
 Gibt einen beliebigen Text beliebig oft hintereinander aus. (Hilfreich beim erstellen von Tabellen) Dabei wird als 1. Parameter die Anzahl der auszuführenden Ausgaben festgelegt. Der 2. Parameter ist der Text, der wiederholt wird, der als String an die Funktion übergeben wird.
 
