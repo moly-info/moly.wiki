@@ -57,6 +57,7 @@ Rückgabewert ist 0 wenn alles fehlerfrei durchgelaufen ist (ansonsten return 1)
 
 #### void free_heap(void)
 Diese Funktion gibt den Speicherplatz des Heaps wieder frei.
+Natürlich nur, wenn auch wirklich Speicherplatz verwendet worden ist.
 
 #### break_menue(void)
 Diese Funktion realisiert das  Pausenmenü, in dem man dann auswählen kann, ob man das Spiel speichern will, einen anderen Spielstand laden will, weiterspielen möchte oder das Spiel nach dem aktuellen Spielzug beenden möchten.
