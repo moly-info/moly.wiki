@@ -2,7 +2,7 @@
 
 Dieses Wiki dient dazu alle Entwicklungsstadien zu dokumentieren. Zudem ist es ein Nachschlagewerk, bei dem man sich über die Funktionsweise anderer Module informieren kann. Dies setzt somit vorraus, dass bei jedem Upload auch die "Bedienungsanleitung" der eigenen Module aktuell gehalten wird.
 ***
-## Downloadanleitung
+**Downloadanleitung**
 Auf Seite wird genau erklärt wie man unser Spiel herunterladen kann.
 ***
 [Hier](https://github.com/moly-info/moly/wiki/Synchronisierung) wird beschrieben wie du deinen Rechner auf die Synchronisierung vorbereitest und es effektiv nutzt.
